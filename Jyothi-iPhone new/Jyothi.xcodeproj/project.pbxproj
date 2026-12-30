@@ -1,0 +1,200 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+		AAAAAAAAAAAAAAAAAAAAAAC8 /* JyothiApp.swift */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA64; };
+		AAAAAAAAAAAAAAAAAAAAAAC9 /* Schedule.swift */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA65; };
+		AAAAAAAAAAAAAAAAAAAAAACA /* Notifications.swift */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA66; };
+		AAAAAAAAAAAAAAAAAAAAAACB /* Assistant.swift */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA67; };
+		AAAAAAAAAAAAAAAAAAAAAACC /* Today.swift */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA68; };
+		AAAAAAAAAAAAAAAAAAAAAACD /* Week.swift */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA69; };
+		AAAAAAAAAAAAAAAAAAAAAACE /* SettingsPanel.swift */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA6A; };
+		AAAAAAAAAAAAAAAAAAAAAACF /* Chat.swift */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA6B; };
+		AAAAAAAAAAAAAAAAAAAAAAD0 /* Assets.xcassets */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA6C; };
+		AAAAAAAAAAAAAAAAAAAAAAD1 /* Timetable.json */ = {isa = PBXBuildFile; fileRef = AAAAAAAAAAAAAAAAAAAAAA6D; };
+		AAAAAAAAAAAAAAAAAAAAAA64 /* JyothiApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JyothiApp.swift; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA65 /* Schedule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Schedule.swift; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA66 /* Notifications.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Notifications.swift; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA67 /* Assistant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Assistant.swift; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA68 /* Today.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Today.swift; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA69 /* Week.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Week.swift; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA6A /* SettingsPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsPanel.swift; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA6B /* Chat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Chat.swift; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA6C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA6D /* Timetable.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Timetable.json; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAA6E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AAAAAAAAAAAAAAAAAAAAAAA4 /* Jyothi.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Jyothi.app; sourceTree = BUILT_PRODUCTS_DIR; };
+
+		AAAAAAAAAAAAAAAAAAAAAAA1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = { AAAAAAAAAAAAAAAAAAAAAAA2 = { CreatedOnToolsVersion = 26.0; }; };
+			};
+			buildConfigurationList = AAAAAAAAAAAAAAAAAAAAAAAA;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base,);
+			mainGroup = AAAAAAAAAAAAAAAAAAAAAAA3;
+			productRefGroup = AAAAAAAAAAAAAAAAAAAAAAA5;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (AAAAAAAAAAAAAAAAAAAAAAA2,);
+		};
+		AAAAAAAAAAAAAAAAAAAAAAA2 /* Jyothi */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AAAAAAAAAAAAAAAAAAAAAAAB;
+			buildPhases = (AAAAAAAAAAAAAAAAAAAAAAA7, AAAAAAAAAAAAAAAAAAAAAAA8, AAAAAAAAAAAAAAAAAAAAAAA9,);
+			buildRules = ();
+			dependencies = ();
+			name = Jyothi;
+			productName = Jyothi;
+			productReference = AAAAAAAAAAAAAAAAAAAAAAA4;
+			productType = "com.apple.product-type.application";
+		};
+		AAAAAAAAAAAAAAAAAAAAAAA3 = {
+			isa = PBXGroup;
+			children = (AAAAAAAAAAAAAAAAAAAAAAA6, AAAAAAAAAAAAAAAAAAAAAAA5,);
+			sourceTree = "<group>";
+		};
+		AAAAAAAAAAAAAAAAAAAAAAA5 /* Products */ = {
+			isa = PBXGroup;
+			children = (AAAAAAAAAAAAAAAAAAAAAAA4,);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AAAAAAAAAAAAAAAAAAAAAAA6 /* Jyothi */ = {
+			isa = PBXGroup;
+			children = (
+				AAAAAAAAAAAAAAAAAAAAAA64 /* JyothiApp.swift */,
+				AAAAAAAAAAAAAAAAAAAAAA65 /* Schedule.swift */,
+				AAAAAAAAAAAAAAAAAAAAAA66 /* Notifications.swift */,
+				AAAAAAAAAAAAAAAAAAAAAA67 /* Assistant.swift */,
+				AAAAAAAAAAAAAAAAAAAAAA68 /* Today.swift */,
+				AAAAAAAAAAAAAAAAAAAAAA69 /* Week.swift */,
+				AAAAAAAAAAAAAAAAAAAAAA6A /* SettingsPanel.swift */,
+				AAAAAAAAAAAAAAAAAAAAAA6B /* Chat.swift */,
+				AAAAAAAAAAAAAAAAAAAAAA6C /* Assets.xcassets */,
+				AAAAAAAAAAAAAAAAAAAAAA6D /* Timetable.json */,
+				AAAAAAAAAAAAAAAAAAAAAA6E /* Info.plist */,
+			);
+			path = Jyothi;
+			sourceTree = "<group>";
+		};
+		AAAAAAAAAAAAAAAAAAAAAAA7 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AAAAAAAAAAAAAAAAAAAAAAC8 /* JyothiApp.swift */,
+				AAAAAAAAAAAAAAAAAAAAAAC9 /* Schedule.swift */,
+				AAAAAAAAAAAAAAAAAAAAAACA /* Notifications.swift */,
+				AAAAAAAAAAAAAAAAAAAAAACB /* Assistant.swift */,
+				AAAAAAAAAAAAAAAAAAAAAACC /* Today.swift */,
+				AAAAAAAAAAAAAAAAAAAAAACD /* Week.swift */,
+				AAAAAAAAAAAAAAAAAAAAAACE /* SettingsPanel.swift */,
+				AAAAAAAAAAAAAAAAAAAAAACF /* Chat.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AAAAAAAAAAAAAAAAAAAAAAA8 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AAAAAAAAAAAAAAAAAAAAAAA9 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AAAAAAAAAAAAAAAAAAAAAAD0 /* Assets.xcassets */,
+				AAAAAAAAAAAAAAAAAAAAAAD1 /* Timetable.json */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AAAAAAAAAAAAAAAAAAAAAAAA = {isa = XCConfigurationList; buildConfigurations = (AAAAAAAAAAAAAAAAAAAAAAAC, AAAAAAAAAAAAAAAAAAAAAAAD,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		AAAAAAAAAAAAAAAAAAAAAAAB = {isa = XCConfigurationList; buildConfigurations = (AAAAAAAAAAAAAAAAAAAAAAAE, AAAAAAAAAAAAAAAAAAAAAAAF,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		AAAAAAAAAAAAAAAAAAAAAAAC = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AAAAAAAAAAAAAAAAAAAAAAAE = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Jyothi/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks",);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = app.jyothi.adb.timetable;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		AAAAAAAAAAAAAAAAAAAAAAAD = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AAAAAAAAAAAAAAAAAAAAAAAF = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Jyothi/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks",);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = app.jyothi.adb.timetable;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+	};
+	rootObject = AAAAAAAAAAAAAAAAAAAAAAA1 /* Project object */;
+}

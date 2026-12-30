@@ -1,0 +1,33 @@
+{
+  "college": "Jyothi Engineering College",
+  "section": "S4 AD B",
+  "room": "WAB 407",
+  "effective": "2026-12-07",
+  "regular": ["09:00-09:50", "09:50-10:40", "10:50-11:40", "11:40-12:30", "13:20-14:10", "14:20-15:10", "15:10-16:00"],
+  "friday":  ["09:00-09:50", "09:50-10:40", "10:50-11:40", "11:40-12:30", "13:50-14:30", "14:40-15:20", "15:20-16:00"],
+  "week": [
+    ["coa",  "lab",   "lab", "lab", "ethics", "math", "osT"],
+    ["dbms", "choice","os",  "coa", "lab",    "lab",  "lab"],
+    ["coa",  "math",  "dbms","pt",  "choice", "hon",  "hon"],
+    ["math", "choice","coaR","dbms","skill",  "skill","skill"],
+    ["os",   "ethics","os",  "math","choice", "dbmsT","coa"]
+  ],
+  "subjects": {
+    "coa":    {"title":"Computer Architecture", "full":"Computer Organization and Architecture", "code":"25CSZ404", "teacher":"Dr. Sandeep C S", "tag":"SCS", "icon":"cpu", "color":0, "keywords":["coa","architecture","organization","organisation","computer","sandeep","scs"]},
+    "dbms":   {"title":"Database Systems", "full":"Database Management Systems", "code":"25CST402", "teacher":"Ms. Neenu Jose", "tag":"NEJ", "icon":"cylinder.split.1x2.fill", "color":1, "keywords":["dbms","database","databases","neenu","nej"]},
+    "os":     {"title":"Operating Systems", "code":"25CST403", "teacher":"Dr. Bineesh M", "tag":"BIM", "icon":"desktopcomputer", "color":2, "keywords":["os","operating systems","operating system","bineesh","bim"]},
+    "math":   {"title":"Mathematics IV", "full":"Mathematics for Information Science IV", "code":"25MAT401", "teacher":"Mr. Rich K J", "tag":"RIK", "icon":"function", "color":3, "keywords":["math","maths","mathematics","mat","rich","rik"]},
+    "ethics": {"title":"Engineering Ethics", "full":"Engineering Ethics and Sustainable Development", "code":"25HUT347", "teacher":"Ms. Deepa Johnson", "tag":"DEJ", "icon":"leaf.fill", "color":4, "keywords":["engineering ethics","ethics","sustainable","deepa","dej","hut"]},
+    "choice": {"title":"Pattern Recognition / Privacy", "full":"Foundation of Pattern Recognition or Data Science Privacy and Ethics", "code":"25ADT415 / 412", "teacher":"Dr. Gayathri V / Ms. Linta A T", "tag":"GAV / LAT", "icon":"square.grid.2x2.fill", "color":5, "keywords":["elective","adt","choice"]},
+    "pattern":{"title":"Pattern Recognition", "full":"Foundation of Pattern Recognition", "code":"25ADT415", "teacher":"Dr. Gayathri V", "tag":"GAV", "icon":"square.grid.2x2.fill", "color":5, "keywords":["pattern","recognition","fpr","gayathri","gav","elective"]},
+    "privacy":{"title":"Data Privacy & Ethics", "full":"Data Science Privacy and Ethics", "code":"412 / 25ADT41N", "teacher":"Ms. Linta A T", "tag":"LAT", "icon":"lock.shield.fill", "color":5, "keywords":["privacy","data science privacy","linta","lat","25adt412","elective"]},
+    "lab":    {"title":"ADS / DBMS Lab", "full":"Foundations of AI and Data Science Lab or DBMS Lab", "code":"25ADL407 / 25CSL408", "teacher":"Anjali & Leeshma / Bineesh & Neenu", "tag":"AO, LKV / BM, NJ", "icon":"flask.fill", "color":1, "keywords":["lab","labs","practical"]},
+    "ads":    {"title":"ADS Lab", "full":"Foundations of AI and Data Science Lab", "code":"25ADL407", "teacher":"Ms. Anjali O & Ms. Leeshma O. V", "tag":"AO, LKV", "icon":"flask.fill", "color":1, "keywords":["ads","ads lab","ai lab","data science lab","anjali","leeshma","25adl407"]},
+    "sql":    {"title":"DBMS Lab", "code":"25CSL408", "teacher":"Dr. Bineesh M & Ms. Neenu Jose", "tag":"BM, NJ", "icon":"cylinder.split.1x2.fill", "color":1, "keywords":["dbms lab","database lab","sql","25csl408"]},
+    "pt":     {"title":"PT / Library", "code":"PT / Lib", "teacher":"Dr. Bineesh M & Dr. Gayathri V", "tag":"BM, GV", "icon":"book.fill", "color":4, "keywords":["pt","library","lib","sports"]},
+    "hon":    {"title":"Honour / Minor / Remedial", "code":"Period 6–7", "teacher":"Faculty not listed", "tag":"", "icon":"graduationcap.fill", "color":2, "keywords":["honour","honor","honours","honors","minor","remedial"]},
+    "skill":  {"title":"Skill Enhancement", "code":"Period 5–7", "teacher":"Faculty not listed", "tag":"", "icon":"lightbulb.fill", "color":3, "keywords":["skill","skills","enhancement"]},
+    "lunch":  {"title":"Lunch break", "code":"Lunch", "teacher":"", "tag":"", "icon":"fork.knife", "color":4, "keywords":["lunch","food"]},
+    "break":  {"title":"Short break", "code":"Break", "teacher":"", "tag":"", "icon":"cup.and.saucer.fill", "color":6, "keywords":["break","breaks","interval","recess"]}
+  }
+}
